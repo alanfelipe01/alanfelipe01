@@ -51,7 +51,7 @@ Landing page feita sob encomenda para uma empresa júnior da UFC, para divulgar 
 ## <img src="./assets/icons/icon-stats.svg" alt="" height="24" /> GitHub
 
 <div align="center">
-  <img src="./assets/stats/stats.svg?v=bc816104b4f15a5844c6be30f37f29940aaf3896" alt="GitHub Stats" width="48%" />
+  <img src="./assets/stats/stats.svg?v=d1b46d0a0036a7225a10c969303dcd7057eeb5f5" alt="GitHub Stats" width="48%" />
   <img src="./assets/stats/top-langs.svg?v=f118ca4135ad9cc833eb8cd2034a2f5ec762d981" alt="Top Languages" width="48%" />
 </div>
 
